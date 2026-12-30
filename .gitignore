@@ -1,0 +1,9 @@
+*.json.secret
+*secret*
+.env*
+*key*.json
+*Key*.json
+config_*
+**/configs/**
+**/workspace/**
+__pycache__/

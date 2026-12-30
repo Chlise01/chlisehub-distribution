@@ -1,0 +1,50 @@
+{
+  "release": "github-emergency24-v1",
+  "createdUtc": "2026-12-30T07:33:48Z",
+  "expiresUtc": "2026-12-31T07:33:48Z",
+  "access": "one shared emergency key, unlimited users, fixed 24-hour deadline",
+  "authentication": "temporary client-side emergency check; not server-enforced licensing",
+  "paidCustomerDatabase": "not included; original keys and account files unchanged",
+  "versions": {
+    "growblox": 321,
+    "growlock": 255,
+    "legacy": "245-punch1-experience1-level1"
+  },
+  "sources": {
+    "growblox": {
+      "sha256": "679707ba0447aad16c4e22a5bb2db3fe4b71f7b90299f19d5cd25cbfce449ac7"
+    },
+    "growlock": {
+      "sha256": "4fbce655b671a764b9e6505e2e250fcdf93ad329946b6b3ec95ed16ee6582d67"
+    },
+    "legacy": {
+      "sha256": "cc7d7ac2a1cc103e0677e14d642839fa9106e5921b2f8cbd8daced948b0e2635"
+    }
+  },
+  "files": {
+    "legacy.lua": {
+      "bytes": 56990,
+      "sha256": "0c320a6e0f5ccc7e1673f195211ba6803603dece3703d6fa259be6f2420d2f9f"
+    },
+    "payloads/growblox.lua": {
+      "bytes": 2910275,
+      "sha256": "a6f449cce903036300d81dd754e2b5f98ee7d27a432009e7e774524d4f8626d6"
+    },
+    "payloads/growlock.lua": {
+      "bytes": 1820048,
+      "sha256": "672ec4c8b993201c0bdb82c4ebbe5943b6509d069319dc1de88e95e7733724e5"
+    },
+    "payloads/legacy.lua": {
+      "bytes": 1998888,
+      "sha256": "62f27f30634f1fe84b0b9e2836d8bc802805c4979127d71104c6f25c1cc9ba7d"
+    },
+    "premium.lua": {
+      "bytes": 56615,
+      "sha256": "45ac6ed7630c66e796f2ee394c9b34bdbaecd08b1bafadc2e4ab132876dace50"
+    },
+    "ui.lua": {
+      "bytes": 118720,
+      "sha256": "4a7c8192df30c915f543ffd4822c4e85f600df52b029100d7c34f50f5f6428d8"
+    }
+  }
+}
